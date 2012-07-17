@@ -1,1 +1,1 @@
-Welcome to the wpscan wiki!
+[WordPress Security Tips](https://github.com/wpscanteam/wpscan/wiki/WordPress-Security-Tips)
