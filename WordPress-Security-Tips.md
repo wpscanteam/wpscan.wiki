@@ -56,7 +56,7 @@ By default WordPress uses the 'wp_' database table prefix. This prefix makes it 
 
 The more privileged users there are the more chance that one of them has a weak password. By keeping privileged users to a minimum you reduce the risk of them being compromised.
 
-**15. Remove version from the generator tags (index page and RSS feed).**
+**15. Remove the version number from the generator tags (index page and RSS feed).**
 
 WordPress by default advertises its version in HTML generator meta tags both on the index page and within its RSS feed. By removing these it makes it more difficult for an attacker to find out the blog's version.
 
