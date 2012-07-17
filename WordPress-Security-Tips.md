@@ -1,84 +1,84 @@
 **# DRAFT VERSION - 17.07.2012**
 
-1. Keep your blog on subdomain.
+**1. Keep your blog on subdomain.**
 
 Although not a silver bullet, this will help in the prevention of some Cross-Site Scripting (XSS) attacks as your blog will protected by the browser's Same Origin Policy (SOP). This may, however, affect your blog's Google pagerank.
 
-2. Move your wp-content directory.
+**2. Move your wp-content directory.**
 
 Moving the wp-content directory will help in protecting your blog against some 0day attacks. "Since Version 2.6, you can move the wp-content directory, which holds your themes, plugins, and uploads, outside of the WordPress application directory." [http://codex.wordpress.org/Editing_wp-config.php#Moving_wp-content](http://codex.wordpress.org/Editing_wp-config.php#Moving_wp-content)
 
-3. Don't use the 'admin' username.
+**3. Don't use the 'admin' username.**
 
 WordPress used to set the 'admin' username by default on all installations. In recent versions the username can now be chosen on installation. Since it is widely known that a lot of WordPress blogs use the 'admin' username it is a prime target for brute force attacks.
 
-4. Keep plugin installations to a minimum.
+**4. Keep plugin installations to a minimum.**
 
 Through experience we've found that WordPress plugins are normally the weakest link in WordPress blog's security. Many plugins are susceptible to Cross-Site Scripting (XSS), SQL Injection and other attacks. By keeping plugin installations to a minimum you reduce the attack surface.
 
-5. Move the wp_config.php file one directory up, outside of the web root directory.
+**5. Move the wp_config.php file one directory up, outside of the web root directory.**
 
 WordPress will look inside the web root directory for the wp-config.php file as well as within the directory above it. This will help in minimising the file being exposed to the Internet.
 
-6. Turn off directory listing on your web server.
+**6. Turn off directory listing on your web server.**
 
 WordPress suffers from many [Full Path Disclosure](https://www.owasp.org/index.php/Full_Path_Disclosure) (FPD) vulnerabilities which can be used to facilitate in further attacks such as [Path Traversal](https://www.owasp.org/index.php/Path_Traversal) attacks. A bandaid for these bugs is to turn off directory listing in your web server's configuration file.
 
-7. Ensure any TimThumb files are up to date.
+**7. Ensure any TimThumb files are up to date.**
 
 TimThumb is a small php script for cropping, zooming and resizing web images which many WordPress themes use. In 2011 a Remote Code Execution vulnerability was found to affect it and was actively exploited. This vulnerability has been fixed in recent versions of TimThumb. If your WordPress theme uses the TimThumb script ensure that it is the latest version.
 
-8. Use a login lockdown plugin.
+**8. Use a login lockdown plugin.**
 
 WordPress by default does not limit the number of unsuccessful login attempts which makes it susceptible to a password brute force attack. There are many plugins which introduce this functionality as well as other login security features.
 
-9. Remove the readme.html file.
+**9. Remove the readme.html file.**
 
 Every time WordPress is installed or updated a file called readme.html is included. This file may disclose your blog's version number which could aid an attacker in exploitation.
 
-10. Keep WordPress and its plugins updated.
+**10. Keep WordPress and its plugins updated.**
 
 WordPress and plugin authors are constantly fixing bugs and security issues within their code and releasing new versions. At the time of writing only [21.5%](http://wordpress.org/about/stats/) of WordPress blogs are running the latest version.
 
-11. Administration over SSL.
+**11. Administration over SSL.**
 
 The wp-login.php file is often accessed over un-encrypted channels such as HTTP. By ensuring the connection is encrypted when you submit your login credentials you reduce the risk of Man In The Middle (MITM) attacks. For further information see: [http://codex.wordpress.org/Administration_Over_SSL](http://codex.wordpress.org/Administration_Over_SSL)
 
-12. Use unprivileged database user for non-admin functionality. (needs some WP modification)
+**12. Use unprivileged database user for non-admin functionality. (needs some WP modification)**
 
 By default WordPress uses the same database user for all users, anonymous users through to authenticated admins. With some code tweaks it is possible to use a lower privileged database user for anonymous users, reducing the risk of database compromise. 
 
-13. Don't use the default 'wp_' table prefix.
+**13. Don't use the default 'wp_' table prefix.**
 
 By default WordPress uses the 'wp_' database table prefix. This prefix makes it easy for attackers to guess table names. It is recommended that alternative prefixes be used.
 
-14. Keep privileged users to a minimum.
+**14. Keep privileged users to a minimum.**
 
 The more privileged users there are the more chance that one of them has a weak password. By keeping privileged users to a minimum you reduce the risk of them being compromised.
 
-15. Remove version from the generator tags (index page and RSS feed).
+**15. Remove version from the generator tags (index page and RSS feed).**
 
 WordPress by default advertises its version in HTML generator meta tags both on the index page and within its RSS feed. By removing these it makes it more difficult for an attacker to find out the blog's version.
 
-16. Add a layer of protection to the wp-admin directory and the wp-login.php file with HTTP Basic Authentication.
+**16. Add a layer of protection to the wp-admin directory and the wp-login.php file with HTTP Basic Authentication.**
 
-17. Disable the theme and plugin editor.
+**17. Disable the theme and plugin editor.**
 
 Attackers whom have gained access to the theme/plugin editor could use them to execute their own malicious code. The theme and plugin editor can be disabled within the wp-config.php file.
 
-18. Only use plugins from the official directory.
+**18. Only use plugins from the official directory.**
 
 It is recommended that only plugins published on the official WordPress plugins website be installed. WordPress does some plugin vetting which should catch rouge plugins.
 
-19. Don't store backups on public directories.
+**19. Don't store backups on public directories.**
 
 Backup files should not be stored within a public web directory. The backup file names may be guessed via the use of brute force techniques.
 
-20. Remove 'Powered by WordPress' from the blog's footer.
+**20. Remove 'Powered by WordPress' from the blog's footer.**
 
 Attackers may use search engines to find potential vulnerable victims. By removing the 'powered by' text it may help in basic attacker enumeration.
 
-21. Enable X-Frame-Options for unauthenticated users.
+**21. Enable X-Frame-Options for unauthenticated users.**
 
 WordPress in recent versions uses the 'X-Frame-Options' HTTP header for privileged users to tell the browser where HTML frames are allowed to be loaded from. This isn't however set for unauthenticated users, allowing for potential [ClickJacking](https://www.owasp.org/index.php/Clickjacking) attacks.
 
