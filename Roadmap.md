@@ -11,4 +11,4 @@
 * Video tutorials. (Issue #84)
 * Documentation.
 * Fix username detection. (Issue #80)
-* Check for local changes before update. (Issue #75)
+* ~~Check for local changes before update. (Issue #75)~~
