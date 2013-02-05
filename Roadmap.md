@@ -10,5 +10,5 @@
 * Output Module that supports XML and others. (Issue #72)
 * Video tutorials. (Issue #84)
 * Documentation.
-* Fix username detection. (Issue #80)
+* ~~Fix username detection. (Issue #80)~~
 * ~~Check for local changes before update. (Issue #75)~~
