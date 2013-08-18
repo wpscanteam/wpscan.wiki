@@ -1,6 +1,5 @@
 ## 4.0
 
-* Advanced plugin enumeration. (Issue #52)
 * Slow down requests to evade dumb WAFs.
 * Enumerate user specified files (spider).
 
