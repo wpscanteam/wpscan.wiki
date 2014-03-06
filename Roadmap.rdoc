@@ -1,9 +1,9 @@
-## 4.0
+== 4.0
 
 * Slow down requests to evade dumb WAFs.
 * Enumerate user specified files (spider).
 
-## 3.0
+== 3.0
 
 * Parallel Processing. (Issues #344 & #336)
 * New API and updater for databases. (Issue #41)
