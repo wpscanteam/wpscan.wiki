@@ -1,5 +1,3 @@
-**# DRAFT VERSION - 17.07.2012**
-
 **1. Keep your blog on a subdomain.**
 
 Although not a silver bullet, this will help in the affect of some Cross-Site Scripting (XSS) attacks as your blog will be affected by the browser's Same Origin Policy (SOP). This may, however, affect your blog's Google page rank.
