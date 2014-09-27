@@ -10,7 +10,7 @@
 * 2013-2501 - https://wpvulndb.com/vulnerabilities/6773
 * 2013-2204
 * 2013-2203
-* 2013-2202
+* 2013-2202 - https://wpvulndb.com/vulnerabilities/5983
 * 2013-2201
 * 2013-2200
 * 2013-2199
