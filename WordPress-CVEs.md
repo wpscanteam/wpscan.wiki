@@ -5,17 +5,17 @@
 * 2013-7187
 * 2013-6837
 * 2013-6797
-* 2013-5918 done
-* 2013-2640 done
-* 2013-2501 done
+* 2013-5918 - https://wpvulndb.com/vulnerabilities/6879
+* 2013-2640 - https://wpvulndb.com/vulnerabilities/6974
+* 2013-2501 - https://wpvulndb.com/vulnerabilities/6773
 * 2013-2204
 * 2013-2203
 * 2013-2202
 * 2013-2201
 * 2013-2200
 * 2013-2199
-* 2013-1765 done
-* 2013-1464 done
+* 2013-1765 - https://wpvulndb.com/vulnerabilities/6740
+* 2013-1464 - https://wpvulndb.com/vulnerabilities/6734
 
 # 2012
 
@@ -165,7 +165,7 @@
 * 2010-4875
 * 2010-4839
 * 2010-4825
-* 2010-4779 done
+* 2010-4779 - https://wpvulndb.com/vulnerabilities/7120
 * 2010-4747
 * 2010-4637
 * 2010-4630
