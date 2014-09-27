@@ -3,7 +3,7 @@
 * 2013-7240 - Dewplayer issues
 * 2013-7233
 * 2013-7187
-* 2013-6837
+* 2013-6837 - https://wpvulndb.com/vulnerabilities/7388
 * 2013-6797 - https://wpvulndb.com/vulnerabilities/6973
 * 2013-5918 - https://wpvulndb.com/vulnerabilities/6879
 * 2013-2640 - https://wpvulndb.com/vulnerabilities/6974
