@@ -16,6 +16,7 @@
 * 2013-2199
 * 2013-1765 - https://wpvulndb.com/vulnerabilities/6740
 * 2013-1464 - https://wpvulndb.com/vulnerabilities/6734
+* 2013-0235 - https://wpvulndb.com/vulnerabilities/5988
 
 # 2012
 
