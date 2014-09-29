@@ -350,7 +350,7 @@
 * 2006-0733
 * 2005-4463
 * 2005-3330
-* 2005-2612
+* 2005-2612 - http://www.rapid7.com/db/modules/exploit/unix/webapp/php_wordpress_lastpost
 * 2005-2110
 * 2005-2109
 * 2005-2107
