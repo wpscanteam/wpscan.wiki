@@ -20,8 +20,8 @@
 
 # 2012
 
-* 2012-6527
-* 2012-6512
+* 2012-6527 - https://wpvulndb.com/vulnerabilities/6727
+* 2012-6512 - https://wpvulndb.com/vulnerabilities/6312
 * 2012-6511
 * 2012-6312
 * 2012-5913
