@@ -31,9 +31,9 @@
 * 2012-5350
 * 2012-5346
 * 2012-5328
-* 2012-5327
-* 2012-5325
-* 2012-5318
+* 2012-5327 - https://wpvulndb.com/vulnerabilities/6433
+* 2012-5325 - https://wpvulndb.com/vulnerabilities/6337
+* 2012-5318 - https://wpvulndb.com/vulnerabilities/6334
 * 2012-5310 - https://wpvulndb.com/vulnerabilities/7631
 * 2012-5229
 * 2012-5178
@@ -78,7 +78,7 @@
 * 2012-1786
 * 2012-1785
 * 2012-1205
-* 2012-1125
+* 2012-1125 - https://wpvulndb.com/vulnerabilities/6334
 * 2012-1068
 * 2012-1067
 * 2012-1011
