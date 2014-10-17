@@ -1,6 +1,6 @@
 These WordPress security tips are listed in no particular order. This is a working document on a wiki - feel free to contribute.
 
-**For further WordPress hardening tips see: [http://codex.wordpress.org/Hardening_WordPress](http://codex.wordpress.org/Hardening_WordPress)**
+For further WordPress hardening tips see: [http://codex.wordpress.org/Hardening_WordPress](http://codex.wordpress.org/Hardening_WordPress)
 
 **1. Keep the blog on a subdomain.**
 
