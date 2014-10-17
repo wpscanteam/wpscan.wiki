@@ -9,7 +9,7 @@ This will ensure your blog is on a different 'origin' than your main website. Th
 **2. Move the wp-content directory.**
 
 Moving the wp-content directory will help protect your blog against some automated attacks.
->Since Version 2.6, you can move the wp-content directory, which holds your themes, plugins, and uploads, >outside of the WordPress application directory.
+>Since Version 2.6, you can move the wp-content directory, which holds your themes, plugins, and uploads, outside of the WordPress application directory.
 [http://codex.wordpress.org/Editing_wp-config.php#Moving_wp-content](http://codex.wordpress.org/Editing_wp-config.php#Moving_wp-content)
 
 **3. Do not use the 'admin' username.**
