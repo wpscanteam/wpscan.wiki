@@ -25,10 +25,10 @@
 * 2012-6511
 * 2012-6312 - https://wpvulndb.com/vulnerabilities/6668
 * 2012-5913 - https://wpvulndb.com/vulnerabilities/7630
-* 2012-5868
+* 2012-5868 - https://wpvulndb.com/vulnerabilities/7531
 * 2012-5388
 * 2012-5387
-* 2012-5350
+* 2012-5350 - https://wpvulndb.com/vulnerabilities/6354
 * 2012-5346
 * 2012-5328
 * 2012-5327 - https://wpvulndb.com/vulnerabilities/6433
