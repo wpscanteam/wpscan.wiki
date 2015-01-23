@@ -353,7 +353,7 @@
 * 2005-2612 - http://www.rapid7.com/db/modules/exploit/unix/webapp/php_wordpress_lastpost
 * 2005-2110
 * 2005-2109
-* 2005-2107
+* 2005-2107 - https://wpvulndb.com/vulnerabilities/7766
 * 2005-1921 - https://wpvulndb.com/vulnerabilities/7765
 * 2005-1810 - https://wpvulndb.com/vulnerabilities/7615
 * 2004-1584 - https://wpvulndb.com/vulnerabilities/7614
