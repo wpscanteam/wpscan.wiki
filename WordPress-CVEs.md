@@ -354,7 +354,7 @@
 * 2005-2110
 * 2005-2109
 * 2005-2107
-* 2005-1921
+* 2005-1921 - https://wpvulndb.com/vulnerabilities/7765
 * 2005-1810 - https://wpvulndb.com/vulnerabilities/7615
 * 2004-1584 - https://wpvulndb.com/vulnerabilities/7614
 * 2004-1559 - https://wpvulndb.com/vulnerabilities/7613
