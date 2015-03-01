@@ -1,22 +1,22 @@
 # 2014
 
 * 2014-9039
-* 2014-9038
+* 2014-9038 - https://wpvulndb.com/vulnerabilities/7696
 * 2014-9037
 * 2014-9036
 * 2014-9035
-* 2014-9034
-* 2014-9033
-* 2014-9032
-* 2014-9031
+* 2014-9034 - https://wpvulndb.com/vulnerabilities/7681
+* 2014-9033 - https://wpvulndb.com/vulnerabilities/7691
+* 2014-9032 - https://wpvulndb.com/vulnerabilities/7697
+* 2014-9031 - https://wpvulndb.com/vulnerabilities/7680
 * 2014-5266
 * 2014-5265
-* 2014-5240
+* 2014-5240 - https://wpvulndb.com/vulnerabilities/7529
 * 2014-5205
-* 2014-5204
-* 2014-5203
-* 2014-0166
-* 2014-0165
+* 2014-5204 - https://wpvulndb.com/vulnerabilities/7528
+* 2014-5203 - https://wpvulndb.com/vulnerabilities/7527
+* 2014-0166 - https://wpvulndb.com/vulnerabilities/5964
+* 2014-0165 - https://wpvulndb.com/vulnerabilities/5965
 
 # 2013
 
