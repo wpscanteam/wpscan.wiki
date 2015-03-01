@@ -358,3 +358,4 @@
 * 2005-1810 - https://wpvulndb.com/vulnerabilities/7615
 * 2004-1584 - https://wpvulndb.com/vulnerabilities/7614
 * 2004-1559 - https://wpvulndb.com/vulnerabilities/7613
+* 2003-1598
