@@ -1,1 +1,1 @@
-Since WPScan v3, use the ```--format cli-no-colour```
+Since WPScan v3, use the ```--format cli-no-colour``` cli option.
