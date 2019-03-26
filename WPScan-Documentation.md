@@ -1,4 +1,4 @@
-# WPScan User Documentation - DRAFT
+# WPScan User Documentation - DRAFT - OUTDATED
 
 ## Introduction
 What WPScan is, where to find info...
