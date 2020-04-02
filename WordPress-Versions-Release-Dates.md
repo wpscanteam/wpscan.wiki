@@ -1,1 +1,0 @@
-The list includes the Security Releases: https://codex.wordpress.org/WordPress_Versions
