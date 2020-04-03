@@ -44,7 +44,7 @@ WPScan keeps a local database of metadata that is used to output useful informat
 
 `wpscan --update`
 
-_Please note that this data does not include the vulnerability data._
+_Please note that this data does not include the vulnerability data. See [Vulnerability Database](https://github.com/wpscanteam/wpscan/wiki/WPScan-User-Documentation#vulnerability-database) for information on the vulnerability data._
 
 ## Enumeration Modes
 
