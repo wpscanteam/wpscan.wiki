@@ -26,7 +26,7 @@ Example Docker command to enumerate usernames:
 
 ## Updating
 
-## WPScan
+### WPScan
 
 To update the WPScan software:
 
@@ -38,7 +38,7 @@ To update WPScan in Kali Linux or other Linux distribution:
 
 `apt-get update && apt-get upgrade`
 
-## Metadata Data
+### Metadata Data
 
 WPScan keeps a local database of metadata that is used to output useful information, such as the latest version of a plugin. The local database can be updated with the following command:
 
