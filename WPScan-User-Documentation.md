@@ -38,7 +38,7 @@ To update the WPScan software:
 
 ### Kali Linux
 
-To update WPScan in Kali Linux or other Linux distribution:
+To update WPScan in Kali Linux:
 
 `apt-get update && apt-get upgrade`
 
