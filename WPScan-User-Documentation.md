@@ -116,3 +116,8 @@ To bypass some simple WAFs you can try the `--random-user-agent` option.
 ## Troubleshooting
 
 If WPScan is not working as expected, you can use the `--proxy` option, and use a web proxy to inspect WPScan's HTTP requests, and the remote server's HTTP responses. This is useful when you do not know why you are getting false positives, or false negatives.
+
+## Keeping Informed
+
+We blog here - [https://blog.wpscan.org/](https://blog.wpscan.org/)
+We tweet here - [https://twitter.com/_wpscan_](https://twitter.com/_wpscan_)
