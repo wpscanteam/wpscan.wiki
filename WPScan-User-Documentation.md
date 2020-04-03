@@ -121,4 +121,4 @@ If WPScan is not working as expected, you can use the `--proxy` option, and use 
 
 We blog here - [https://blog.wpscan.org/](https://blog.wpscan.org/)
 
-We tweet here - [https://twitter.com/_wpscan_](https://twitter.com/_wpscan_)
+We tweet here - [https://twitter.com/\_wpscan\_](https://twitter.com/\_wpscan\_)
