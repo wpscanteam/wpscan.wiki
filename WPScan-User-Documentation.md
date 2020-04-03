@@ -85,7 +85,7 @@ If no option is supplied to the `-e` flag, then the default will be: `vp,vt,tt,c
 
 Here we have put together a bunch of common commands that will help you get started quickly.
 
-_Get your API token from [wpvulndb.com](https://wpvulndb.com/) if you also want the vulnerabilities associated with the detected plugin displaying._
+_NOTE: Get your API token from [wpvulndb.com](https://wpvulndb.com/) if you also want the vulnerabilities associated with the detected plugin displaying._
 
 - For all plugins with known vulnerabilities:
 
