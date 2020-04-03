@@ -24,6 +24,10 @@ Example Docker command to enumerate usernames:
 
 `docker run -it --rm wpscanteam/wpscan --url https://example.com/ --enumerate u`
 
+### Homebrew (macOS)
+
+`brew install wpscan`
+
 ## Updating
 
 ### WPScan
