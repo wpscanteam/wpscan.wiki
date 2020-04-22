@@ -1,1 +1,2 @@
 - [WPScan User Documentation](https://github.com/wpscanteam/wpscan/wiki/WPScan-User-Documentation)
+- [WordPress 3.5 Issues](https://github.com/wpscanteam/wpscan/wiki/WordPress-3.5-Issues)
