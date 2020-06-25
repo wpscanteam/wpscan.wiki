@@ -85,7 +85,7 @@ If you want the most results use the "mixed" mode. However, if you are worried t
 
 ## Enumeration Options
 
-WPScan can enumerate various things from a remote WordPress applcation, such as plugins, themes, usernames, backed up files wp-config.php files, Timthumb files, database exports and more. To use WPScan's enumeration capabilities supply the `-e` option.
+WPScan can enumerate various things from a remote WordPress application, such as plugins, themes, usernames, backed up files wp-config.php files, Timthumb files, database exports and more. To use WPScan's enumeration capabilities supply the `-e` option.
 
 The following enumeration options exist:
 
