@@ -1,3 +1,7 @@
+<a href="https://wpscan.com/">
+  <img src="https://raw.githubusercontent.com/wpscanteam/wpscan/gh-pages/images/wpscan_logo.png" alt="WPScan logo">
+</a>
+
 # WordPress 3.5
 
 WordPress released version 3.5.1 on January 24th 2013 which fixed a number of issues [0]:
