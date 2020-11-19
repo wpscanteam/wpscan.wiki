@@ -1,2 +1,3 @@
 - [WPScan User Documentation](https://github.com/wpscanteam/wpscan/wiki/WPScan-User-Documentation)
+- [WordPress Plugin Security Testing Cheat Sheet](https://github.com/wpscanteam/wpscan/wiki/WordPress-Plugin-Security-Testing-Cheat-Sheet)
 - [WordPress 3.5 Issues](https://github.com/wpscanteam/wpscan/wiki/WordPress-3.5-Issues)
