@@ -1,3 +1,7 @@
+<a href="https://wpscan.com/">
+  <img src="https://raw.githubusercontent.com/wpscanteam/wpscan/gh-pages/images/wpscan_logo.png" alt="WPScan logo">
+</a>
+
 # WordPress Plugin Security Testing Cheat Sheet
 
 This is cheat sheet is heavily used by the WPScan Team when we conduct penetration testing against WordPress plugins. If you would like to have your WordPress plugin, or WordPress website, tested by WordPress security experts, please [contact us](https://wpscan.com/contact).
