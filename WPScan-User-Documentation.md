@@ -53,7 +53,7 @@ Example Docker command to enumerate usernames:
 
 ### Homebrew (macOS)
 
-`brew install wpscanteam/tap/wpscan`
+`brew install wpscanteam/tap/wpscan --HEAD`
 
 ## Updating
 
