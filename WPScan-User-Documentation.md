@@ -8,7 +8,7 @@
 
 WPScan is a free, for non-commercial use, black box WordPress security scanner written for security professionals and blog maintainers to test the security of their sites.
 
-WPScan is written in the Ruby programming language. The first version of WPScan was released on the [16th of June 2011](https://blog.dewhurstsecurity.com/2011/06/16/introducing-wpscan-wordpress-security-scanner.html).
+WPScan is written in the Ruby programming language. The first version of WPScan was released on the [16th of June 2011](https://web.archive.org/web/20120214033644/http://www.ethicalhack3r.co.uk/security/introducing-wpscan-wordpress-security-scanner/).
 
 ## What can WPScan check for?
 
