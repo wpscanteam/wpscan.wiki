@@ -8,8 +8,8 @@ This is cheat sheet is heavily used by the WPScan Team when we conduct penetrati
 
 ## Testing Environments
 
-[Local by Flywheel](https://localwp.com/).
-[DevKinsta](https://kinsta.com/devkinsta/)
+* [Local by Flywheel](https://localwp.com/)
+* [DevKinsta](https://kinsta.com/devkinsta/)
 
 ### Proxy WordPress
 
