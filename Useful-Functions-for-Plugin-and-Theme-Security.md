@@ -62,5 +62,5 @@ function zip_only_contains_allowed_extensions($zip_path, array $allowed_extensio
 }
 
 // Testing things out
-var_dump(zip_only_contains_allowed_extensions('midex.zip', ['png']));
+var_dump(zip_only_contains_allowed_extensions('mixed.zip', ['png']));
 ```
