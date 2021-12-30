@@ -4,7 +4,7 @@
 
 # WordPress Plugin Security Testing Cheat Sheet
 
-This is cheat sheet is heavily used by the WPScan Team when we conduct penetration testing against WordPress plugins. If you would like to have your WordPress plugin, or WordPress website, tested by WordPress security experts, please [contact us](https://wpscan.com/contact).
+This is cheat sheet is heavily used by the WPScan Team when we conduct penetration testing against WordPress plugins.
 
 ## How to: Find WordPress Plugin Vulnerabilities Free eBook
 
