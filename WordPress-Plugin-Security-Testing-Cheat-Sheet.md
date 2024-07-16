@@ -10,6 +10,7 @@ This is cheat sheet is heavily used by the WPScan Team when we conduct penetrati
 
 * [Local by Flywheel](https://localwp.com/)
 * [DevKinsta](https://kinsta.com/devkinsta/)
+* [InstaWP](http://instawp.com/?utm_source=wpcli-gh)
 
 ### Proxy WordPress
 
